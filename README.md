@@ -70,11 +70,12 @@
 
 ---
 
-## Исходники проектов
+## Проекты в репозитории
 
-Код и ассеты лежат в этом репозитории:
-
-- [`projects/gonka2`](projects/gonka2) — Unity-проект гоночной игры «Gonka_2»
-- [`projects/bottle-sort`](projects/bottle-sort) — браузерная головоломка «Сортировка жидкости»
-- [`projects/garage-3d`](projects/garage-3d) — Blender-модели и Unity-сцена гаража
-- [`projects/ar-fitting-room`](projects/ar-fitting-room) — AR-примерочная аксессуаров (Three.js)
+- [`projects/gonka2`](projects/gonka2) — Unity-проект гоночной игры «Gonka_2» (исходники)
+- [`projects/garage-3d`](projects/garage-3d) — Blender-модели и Unity-сцена гаража (исходники)
+- [`projects/bottle-sort`](projects/bottle-sort) — браузерная головоломка «Сортировка жидкости» (скриншоты и описание)
+- [`projects/ar-fitting-room`](projects/ar-fitting-room) — AR-примерочная аксессуаров (скриншоты и описание)
+- [`projects/frog-choir`](projects/frog-choir) — мобильная игра FrogChoir (скриншоты и описание)
+- [`projects/rings-yandex`](projects/rings-yandex) — «Крути кольца» для Яндекс Игр (скриншоты и описание)
+- [`projects/photocraft`](projects/photocraft) — графический редактор PhotoCraft (скриншоты и описание)
