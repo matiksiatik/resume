@@ -16,7 +16,7 @@
 
 ## Навыки
 
-- **Языки:** C#, JavaScript, HTML/CSS
+- **Языки:** Python, JavaScript, HTML/CSS
 - **Unity:** физика (Rigidbody), Input System, Cinemachine, URP, UGUI и TextMeshPro, анимация
 - **Сети:** Mirror — NetworkBehaviour, SyncVar, `[Command]`, `[ClientRpc]`
 - **3D:** Blender — моделирование, UV-развёртка, PBR-материалы, освещение, LOD, экспорт в Unity
